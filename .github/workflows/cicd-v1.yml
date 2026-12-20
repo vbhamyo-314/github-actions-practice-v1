@@ -1,0 +1,33 @@
+name: CICD-V1
+on: 
+  workflow_dispatch:
+
+jobs:
+    CODE-V1:
+      runs-on: ubuntu-slim
+      steps:
+          - name: CODE
+            run: echo "Get the Code"
+    BUILD-V1:
+      runs-on: ubuntu-slim
+      needs: CODE-V1
+      steps:
+          - name: BUILD
+            run: echo "Build the Code"
+    TEST-V1:
+      runs-on: ubuntu-slim
+      needs: BUILD-V1
+      steps:
+          - name: TEST
+            run: echo "Testing the Code"
+    DEPLOY-V1:
+      runs-on: ubuntu-slim
+      needs: [BUILD-V1,TEST-V1]
+      steps:
+          - name: DEPLOY
+            run: echo "Deploy the Code"
+            
+            
+
+      
+    
