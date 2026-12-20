@@ -1,0 +1,15 @@
+# Workflow
+  name: Hello
+
+# manually triggerd the workflow execute
+  on:
+    workflow_dispatch: 
+
+# Job
+  jobs:
+    say-hello:  
+      runs-on: ubuntu-latest # on which system its running.
+      steps:
+        - name: say hello to everone
+          run: echo "hello dosto"
+      
