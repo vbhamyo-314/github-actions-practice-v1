@@ -1,0 +1,21 @@
+# lint check the syntax, code spellings, code indentation
+#  whenever somone changes the code, linter will check if the syntax ,format, indentation is correct or not
+
+
+name: Auto linter
+on:
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkkout the code
+        uses: actions/checkout@v7
+    
+
+        
+
+
+
