@@ -19,7 +19,9 @@ jobs:
 
       - name: Check your code
         run: ruff check .
- 
+
+      - name: fix the code
+        run: ruff check . --fix
     
 
         
