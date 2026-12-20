@@ -1,4 +1,4 @@
-# this code is from flask-app
+# this code is from flask-app name
 from flask import Flask, render_template
 app = Flask(__name__)
 
