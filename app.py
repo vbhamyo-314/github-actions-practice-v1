@@ -1,5 +1,3 @@
-# this code is from flask-app name
-# fix the code
 from flask import Flask, render_template
 app = Flask(__name__)
 
