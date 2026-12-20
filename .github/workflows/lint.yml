@@ -13,6 +13,13 @@ jobs:
     steps:
       - name: checkkout the code
         uses: actions/checkout@v7
+
+      - name: Install Linter
+        run: pip install ruff
+
+      - name: Check your code
+        run: ruff check .
+ 
     
 
         
