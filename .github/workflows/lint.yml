@@ -8,7 +8,7 @@ on:
     paths: "*.py"
 
 jobs:
-  code:
+  code-liinting:
     runs-on: ubuntu-latest
     steps:
       - name: checkkout the code
